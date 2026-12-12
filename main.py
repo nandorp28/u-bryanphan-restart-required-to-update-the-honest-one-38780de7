@@ -1,17 +1,16 @@
 """Restart Required to Update: The Honest One-Line Popup.
 
 Writes the single entry line to the grader output directory.
-The popup speaks in first person, admits it chose the worst
-moment on purpose, and ends on the fake snooze button.
+The popup confesses the update is for hardware the user does
+not own, timed for the worst minute, and the unsaved work pays.
 """
 
 import os
 from pathlib import Path
 
 LINE = (
-    "Restart required: I waited until your 47 tabs, unsaved deck, "
-    "and 2:58pm client call all mattered — "
-    "'Remind me tomorrow' was never a real button."
+    "Restart required: I must install a printer driver at 2:58pm. "
+    "You don't own a printer — your unsaved deck is about to pay for one."
 )
 
 
